@@ -1,0 +1,349 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "description": "Greeting messages from the user",
+      "phrases": [
+        "hello",
+        "hi",
+        "hey",
+        "hey there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "is anyone there",
+        "greetings",
+        "howdy",
+        "hi bot",
+        "hello chatbot",
+        "yo",
+        "whats up",
+        "hello there",
+        "anyone online",
+        "good day"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I assist you with?",
+        "Greetings! How may I help you?"
+      ]
+    },
+    {
+      "name": "goodbye",
+      "description": "User saying farewell",
+      "phrases": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "talk to you later",
+        "i am leaving now",
+        "farewell",
+        "have a good day",
+        "bye bye",
+        "catch you later",
+        "signing off",
+        "im done",
+        "exit",
+        "quit",
+        "see ya",
+        "have a nice one",
+        "talk to you soon"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "Bye! Let me know if you need anything else.",
+        "Farewell! Feel free to chat again anytime."
+      ]
+    },
+    {
+      "name": "thanks",
+      "description": "User thanking the chatbot",
+      "phrases": [
+        "thank you",
+        "thanks",
+        "appreciate it",
+        "helpful",
+        "thank you so much",
+        "thanks a lot",
+        "great help",
+        "that was useful",
+        "you are awesome",
+        "thanks for the help",
+        "perfect thank you",
+        "awesome thanks",
+        "cheers",
+        "that solved my problem",
+        "much appreciated",
+        "thanks bot"
+      ],
+      "responses": [
+        "You're very welcome!",
+        "Anytime! Happy to help.",
+        "Glad I could be of assistance! Let me know if you need anything else."
+      ]
+    },
+    {
+      "name": "order_status",
+      "description": "User asking to check order status (requires order_id)",
+      "phrases": [
+        "where is my order",
+        "track order",
+        "check my order",
+        "order status",
+        "is my order shipped",
+        "status of my order",
+        "i want to track my package",
+        "what is the status of my order",
+        "find my order",
+        "order tracking",
+        "can you look up my order",
+        "show order status",
+        "has my order shipped yet",
+        "did my order ship",
+        "order updates",
+        "retrieve my order detail",
+        "my order status"
+      ],
+      "responses": [
+        "I'd be happy to check your order status. Could you please provide your Order ID (e.g., ORD-12345)?"
+      ],
+      "required_slots": ["order_id"]
+    },
+    {
+      "name": "track_shipment",
+      "description": "User asking about shipment details/delivery",
+      "phrases": [
+        "shipment details",
+        "when will it arrive",
+        "delivery status",
+        "shipping updates",
+        "how long does shipping take",
+        "when is my package arriving",
+        "delivery time estimation",
+        "track my shipment",
+        "is my package delayed",
+        "shipping method info",
+        "delivery date estimation",
+        "when will my order get here",
+        "has my item been delivered",
+        "expected delivery date",
+        "how is it being shipped"
+      ],
+      "responses": [
+        "Standard shipping typically takes 3-5 business days. Express shipping takes 1-2 days. You can track your package details using your order history."
+      ]
+    },
+    {
+      "name": "return_policy",
+      "description": "Questions about returning items",
+      "phrases": [
+        "can i return this",
+        "return policy",
+        "return item",
+        "how to return",
+        "what is your return policy",
+        "can i send an item back",
+        "do you accept returns",
+        "policy for returns",
+        "how many days to return",
+        "return process",
+        "where do i ship returns",
+        "free returns",
+        "returns window",
+        "how can i return a purchase",
+        "unopened returns policy",
+        "returning a damaged product"
+      ],
+      "responses": [
+        "We offer a 30-day return policy for most unused items in their original packaging. You can generate a free prepaid return label in the orders section of your profile."
+      ]
+    },
+    {
+      "name": "refund_request",
+      "description": "User requesting a refund",
+      "phrases": [
+        "i want a refund",
+        "money back",
+        "return money",
+        "get my refund",
+        "how do i get a refund",
+        "i need a refund",
+        "can you refund me",
+        "refund my order",
+        "money refund",
+        "where is my refund",
+        "refund process time",
+        "chargeback or refund",
+        "demanding a refund",
+        "want my cash back",
+        "reimburse me for my order"
+      ],
+      "responses": [
+        "Once we receive and inspect your returned item, refunds are processed back to your original payment method within 5-7 business days."
+      ]
+    },
+    {
+      "name": "cancel_order",
+      "description": "User trying to cancel an order",
+      "phrases": [
+        "cancel my order",
+        "stop order",
+        "delete order",
+        "i want to cancel my purchase",
+        "can i stop my order",
+        "canceling an order",
+        "how to cancel an order",
+        "stop the shipment",
+        "cancel ORD-12345",
+        "i changed my mind cancel order",
+        "please cancel my package",
+        "remove this order",
+        "how do i undo my order",
+        "void order"
+      ],
+      "responses": [
+        "Orders can be canceled within 1 hour of placing them if they haven't shipped yet. Please provide your Order ID, and I will check if we can cancel it for you."
+      ]
+    },
+    {
+      "name": "product_availability",
+      "description": "Checking stock of a product",
+      "phrases": [
+        "is this in stock",
+        "stock availability",
+        "when will it be back in stock",
+        "out of stock",
+        "is this product available",
+        "do you have this item in store",
+        "when are you restocking",
+        "restock schedule",
+        "is item available",
+        "check inventory",
+        "buy out of stock items",
+        "restocking products",
+        "available inventory list"
+      ],
+      "responses": [
+        "Product availability is updated live on our product pages. If an item is out of stock, you can sign up on the product page to receive email updates when it restocks."
+      ]
+    },
+    {
+      "name": "pricing_inquiry",
+      "description": "Inquiring about pricing or discounts",
+      "phrases": [
+        "how much does it cost",
+        "pricing",
+        "plan costs",
+        "subscription rates",
+        "what is the price",
+        "do you have discounts",
+        "current promo codes",
+        "is there a sale",
+        "wholesale pricing",
+        "charge for service",
+        "price of the product",
+        "membership pricing details",
+        "cost of delivery",
+        "any coupon codes available"
+      ],
+      "responses": [
+        "Our standard pricing is listed directly on the product detail page. Standard shipping is free for orders over $50, otherwise it's $4.99."
+      ]
+    },
+    {
+      "name": "complaint",
+      "description": "Unhappy customer submitting a complaint",
+      "phrases": [
+        "i am unhappy",
+        "bad service",
+        "this is terrible",
+        "report an issue",
+        "terrible customer support",
+        "my product is broken",
+        "wrong item received",
+        "this is a scam",
+        "worst experience ever",
+        "angry customer",
+        "extremely disappointed",
+        "very upset",
+        "unprofessional service",
+        "broken product received",
+        "stole my money"
+      ],
+      "responses": [
+        "I am very sorry to hear about your experience. I want to make this right. Let me get an agent to assist you immediately."
+      ],
+      "force_handoff": true
+    },
+    {
+      "name": "human_handoff",
+      "description": "User requesting to talk to a human customer representative",
+      "phrases": [
+        "talk to agent",
+        "human support",
+        "customer representative",
+        "contact human",
+        "let me speak to a person",
+        "can i talk to a real person",
+        "agent support",
+        "speak to human",
+        "talk to a representative",
+        "connect me to an agent",
+        "transfer to agent",
+        "need real help",
+        "help from representative",
+        "escalate to human",
+        "talk to someone"
+      ],
+      "responses": [
+        "I understand. I am transferring you to a human agent now. A representative will be with you shortly."
+      ],
+      "force_handoff": true
+    },
+    {
+      "name": "account_issue",
+      "description": "User having issues with their account login/password",
+      "phrases": [
+        "lock out",
+        "login issues",
+        "password reset",
+        "account problem",
+        "cannot log in",
+        "reset my password",
+        "forgot password",
+        "account locked",
+        "change password",
+        "invalid credentials",
+        "sign in issues",
+        "recovery account",
+        "cant access my profile",
+        "delete account"
+      ],
+      "responses": [
+        "You can reset your password by clicking 'Forgot Password' on the login screen. If your account is locked, please provide your email address and our team will unlock it."
+      ]
+    },
+    {
+      "name": "payment_issue",
+      "description": "User reporting card declines or billing errors",
+      "phrases": [
+        "card declined",
+        "payment failed",
+        "billing issue",
+        "double charged",
+        "checkout error",
+        "cannot pay",
+        "payment rejected",
+        "credit card error",
+        "billing statement wrong",
+        "failed transaction",
+        "payment processing issue",
+        "why did payment fail",
+        "charge on credit card wrong"
+      ],
+      "responses": [
+        "For failed payments, please verify your card details, billing address, and ZIP code. If you were double charged, don't worry—duplicate charges are reversed automatically by your bank within 2-3 business days."
+      ]
+    }
+  ]
+}

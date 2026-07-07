@@ -1,0 +1,43 @@
+=== INTENT CLASSIFIER EVALUATION REPORT ===
+
+Total training size: 157
+Total test size: 53
+
+--- Classification Performance ---
+                      precision    recall  f1-score   support
+
+       account_issue       0.50      0.33      0.40         3
+        cancel_order       1.00      0.25      0.40         4
+           complaint       1.00      0.25      0.40         4
+             goodbye       0.50      0.75      0.60         4
+            greeting       0.60      0.75      0.67         4
+       human_handoff       1.00      0.75      0.86         4
+        order_status       0.44      1.00      0.62         4
+       payment_issue       0.75      1.00      0.86         3
+     pricing_inquiry       0.60      0.75      0.67         4
+product_availability       1.00      0.67      0.80         3
+      refund_request       0.67      0.50      0.57         4
+       return_policy       0.80      1.00      0.89         4
+              thanks       0.67      0.50      0.57         4
+      track_shipment       0.50      0.50      0.50         4
+
+            accuracy                           0.64        53
+           macro avg       0.72      0.64      0.63        53
+        weighted avg       0.71      0.64      0.62        53
+
+--- Confusion Matrix ---
+                         accoun  cancel  compla  goodby  greeti  human_  order_  paymen  pricin  produc  refund  return  thanks  track_  
+account_issue            1       0       0       0       0       0       1       1       0       0       0       0       0       0       
+cancel_order             0       1       0       0       0       0       2       0       0       0       0       0       0       1       
+complaint                0       0       1       2       0       0       0       0       0       0       1       0       0       0       
+goodbye                  0       0       0       3       1       0       0       0       0       0       0       0       0       0       
+greeting                 0       0       0       1       3       0       0       0       0       0       0       0       0       0       
+human_handoff            0       0       0       0       0       3       0       0       0       0       0       0       1       0       
+order_status             0       0       0       0       0       0       4       0       0       0       0       0       0       0       
+payment_issue            0       0       0       0       0       0       0       3       0       0       0       0       0       0       
+pricing_inquiry          0       0       0       0       1       0       0       0       3       0       0       0       0       0       
+product_availability     0       0       0       0       0       0       0       0       0       2       0       0       0       1       
+refund_request           0       0       0       0       0       0       1       0       0       0       2       1       0       0       
+return_policy            0       0       0       0       0       0       0       0       0       0       0       4       0       0       
+thanks                   1       0       0       0       0       0       0       0       1       0       0       0       2       0       
+track_shipment           0       0       0       0       0       0       1       0       1       0       0       0       0       2       
